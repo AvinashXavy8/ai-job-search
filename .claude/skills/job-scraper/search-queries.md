@@ -13,12 +13,13 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 ## Search Sites
 
 Primary (no portal CLIs installed yet; see community-portals for `portals/global/linkedin-search` and country boards):
-- **linkedin.com/jobs** - main source across all target markets (UAE, Germany, Netherlands, Denmark, Sweden, UK, Australia)
+- **linkedin.com/jobs** - main source across all target markets (Germany, Netherlands, Denmark, Sweden, UAE; then Australia, New Zealand, UK)
 - **bayt.com** / **naukrigulf.com** - UAE and GCC
 - **stepstone.de** / **arbeitsagentur.de** - Germany (English-language postings only)
 - **jobnet.dk** / **workindenmark.dk** - Denmark
 - **arbetsformedlingen.se** (Platsbanken) / **jobs.workinsweden.com** - Sweden
 - **seek.com.au** - Australia
+- **seek.co.nz** - New Zealand
 - **findajob.dwp.gov.uk** / **indeed.co.uk** - UK
 - **materials-jobs.com**, **iom3.org** jobs, **twi-global.com** careers - industry boards (optional)
 
@@ -54,6 +55,7 @@ site:linkedin.com/jobs "Metallurgist" (Dubai OR "Abu Dhabi" OR Germany OR Nether
 site:linkedin.com/jobs "Materials Engineer" "visa sponsorship"
 site:bayt.com "Metallurgist" UAE
 site:seek.com.au "Metallurgist" OR "Materials Engineer"
+site:seek.co.nz "Metallurgist" OR "Materials Engineer"
 "Materials Testing" "ISO/IEC 17025" Metallurgist job
 ```
 
@@ -124,8 +126,9 @@ site:linkedin.com/jobs "Materials Scientist" metals
 
 He is open to international relocation, so "commute distance" is replaced by market tiers. Always apply the Eligibility Gate (visa sponsorship) first.
 - Ideal: Germany, Netherlands, Denmark, Sweden (EU, sponsorship routes exist), and UAE (Dubai, Abu Dhabi, Sharjah) for a clear pay rise
-- Acceptable: United Kingdom (only with Skilled Worker sponsorship), Australia (only with sponsorship), Saudi Arabia, Qatar, Oman
-- Borderline: other EU countries with a non-English working language; Canada / New Zealand (often require local work rights)
+- Second choice: Australia, New Zealand, United Kingdom (each only with employer visa sponsorship)
+- Third choice: Saudi Arabia, Qatar, Oman
+- Borderline: other EU countries with a non-English working language; Canada (often requires local work rights)
 - Too far / skip: roles that require citizenship or security clearance, Switzerland (permit quotas), roles requiring German/Swedish/Danish/Dutch fluency
 
 ## Language Filter

@@ -17,7 +17,7 @@ framework_version: 1.2.0
 - **Constraints:** Open to international relocation with employer visa sponsorship. Does not hold a driving licence.
 
 ### Work authorization
-- **Work authorization:** United Arab Emirates: resident on an employment visa, a new UAE employer must sponsor a new work permit (no outside sponsorship needed); India: citizen, no sponsorship needed; Germany: requires sponsorship (EU Blue Card or skilled-worker visa; degree rated Anabin H+, equivalent to a German Bachelor); United Kingdom: requires sponsorship (Skilled Worker visa); Netherlands: requires sponsorship; Denmark: requires sponsorship; Sweden: requires sponsorship; Australia: requires sponsorship; Saudi Arabia: requires employer work visa; Qatar: requires employer work visa; Oman: requires employer work visa
+- **Work authorization:** United Arab Emirates: resident on an employment visa, a new UAE employer must sponsor a new work permit (no outside sponsorship needed); India: citizen, no sponsorship needed; Germany: requires sponsorship (EU Blue Card or skilled-worker visa; degree rated Anabin H+, equivalent to a German Bachelor); United Kingdom: requires sponsorship (Skilled Worker visa); Netherlands: requires sponsorship; Denmark: requires sponsorship; Sweden: requires sponsorship; Australia: requires sponsorship; New Zealand: requires sponsorship (accredited employer work visa); Saudi Arabia: requires employer work visa; Qatar: requires employer work visa; Oman: requires employer work visa
 
 ### Languages
 

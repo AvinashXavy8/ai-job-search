@@ -115,7 +115,7 @@ Does this role advance career goals and contain tasks that energize?
 
 **Career goals:**
 - Move from UAE lab metallurgist to a Materials Engineer / Metallurgist / Materials & Corrosion Engineer role with clearly higher pay
-- Relocate internationally with employer sponsorship (Europe, UK, Australia, or a better-paid GCC role)
+- Relocate internationally with employer sponsorship: first Germany, Netherlands, Denmark, Sweden or a better-paid UAE role; then Australia, New Zealand, UK; then Saudi Arabia, Qatar, Oman
 - Grow from testing into engineering responsibility: material selection, failure analysis ownership, and digital/AI-enabled lab or quality work
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:

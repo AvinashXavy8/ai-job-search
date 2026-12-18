@@ -31,7 +31,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - **LinkedIn headline:** "Metallurgist | Materials & Corrosion Testing | ISO/IEC 17025 Laboratory"
 
 ### Work authorization
-- **Work authorization:** United Arab Emirates: resident on an employment visa, a new UAE employer must sponsor a new work permit (no outside sponsorship needed); India: citizen, no sponsorship needed; Germany: requires sponsorship (EU Blue Card or skilled-worker visa; degree rated Anabin H+, equivalent to a German Bachelor); United Kingdom: requires sponsorship (Skilled Worker visa); Netherlands: requires sponsorship; Denmark: requires sponsorship; Sweden: requires sponsorship; Australia: requires sponsorship; Saudi Arabia: requires employer work visa; Qatar: requires employer work visa; Oman: requires employer work visa
+- **Work authorization:** United Arab Emirates: resident on an employment visa, a new UAE employer must sponsor a new work permit (no outside sponsorship needed); India: citizen, no sponsorship needed; Germany: requires sponsorship (EU Blue Card or skilled-worker visa; degree rated Anabin H+, equivalent to a German Bachelor); United Kingdom: requires sponsorship (Skilled Worker visa); Netherlands: requires sponsorship; Denmark: requires sponsorship; Sweden: requires sponsorship; Australia: requires sponsorship; New Zealand: requires sponsorship (accredited employer work visa); Saudi Arabia: requires employer work visa; Qatar: requires employer work visa; Oman: requires employer work visa
 
 ### Education
 - **B.Tech in Metallurgical Engineering** (2017-2021) - APJ Abdul Kalam Technological University, Amal Jyothi College of Engineering, Kerala, India. CGPA 7.32/10.
@@ -92,7 +92,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 - Secondary: Materials & Corrosion Engineer (junior/mid), Corrosion Engineer, Welding / Weld Qualification Engineer (lab side), Failure Analysis Engineer
 - Adjacent: QA/QC Engineer (materials), Foundry / Process Engineer (castings), Laboratory Supervisor / Technical Manager (ISO/IEC 17025)
 - Experience to target: 2-6 years required; flag 8+ years as a stretch
-- Target markets: UAE and GCC, Germany, Netherlands, Denmark, Sweden, UK, Australia, plus remote-sponsorship-friendly employers elsewhere
+- Target markets, in order: (1) Germany, Netherlands, Denmark, Sweden, UAE; (2) Australia, New Zealand, United Kingdom; (3) Saudi Arabia, Qatar, Oman
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
