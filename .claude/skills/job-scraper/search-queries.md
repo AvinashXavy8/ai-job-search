@@ -1,6 +1,6 @@
 # Search Queries for Job Scraper
 
-<!-- SETUP: Customize these queries based on your skills, target roles, and location -->
+<!-- Populated by /setup on 2026-12-18 for Avinash Xavy. Re-run /setup --section search to change. -->
 
 ## Installed portal CLIs (primary for `/scrape`)
 
@@ -12,108 +12,121 @@ The `site:` query templates in this file are the **WebSearch fallback** — for 
 
 ## Search Sites
 
-Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by the community `linkedin-search` CLI once installed
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+Primary (no portal CLIs installed yet; see community-portals for `portals/global/linkedin-search` and country boards):
+- **linkedin.com/jobs** - main source across all target markets (UAE, Germany, Netherlands, Denmark, Sweden, UK, Australia)
+- **bayt.com** / **naukrigulf.com** - UAE and GCC
+- **stepstone.de** / **arbeitsagentur.de** - Germany (English-language postings only)
+- **jobnet.dk** / **workindenmark.dk** - Denmark
+- **arbetsformedlingen.se** (Platsbanken) / **jobs.workinsweden.com** - Sweden
+- **seek.com.au** - Australia
+- **findajob.dwp.gov.uk** / **indeed.co.uk** - UK
+- **materials-jobs.com**, **iom3.org** jobs, **twi-global.com** careers - industry boards (optional)
 
 Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+- Testing labs: Element, Intertek, TÜV SÜD/Rheinland/Nord, SGS, Bureau Veritas, Applus+, TWI, Kiwa
+- Energy and cables: ADNOC, NKT, Ørsted, Equinor, NOV, Siemens Energy, Vestas, Aker Solutions
+- Metals and manufacturing: casting foundries, steel and aluminium producers, automotive suppliers
 
 ## Query Categories
 
-Queries are grouped by priority. Write **each category in every language from your Languages table** (see Language scope above). Combine each query with your location terms (e.g. your city, region, or metro area) where the site supports it.
+Queries are grouped by priority. All queries are in English only (his only professional working language for these markets). Combine each query with a target-market location where the site supports it.
 
-Each priority has two kinds of block. **Plain terms** blocks are what the portal CLIs consume: one term per line, one CLI call per term, no `OR`, no `site:` prefix, and no location (the CLI's location flag, or the city in `--query` where that portal's SKILL.md says so, carries it). Quote a multi-word phrase only if the portal's `Query syntax:` line says quoting is honoured. **WebSearch-only** blocks are Google syntax (`site:`, quotes, `OR`) for the fallback path and are never passed to a CLI.
+**Organize by function, not job title.** The same underlying work carries different titles across companies and markets.
 
-**Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
+### Priority 1: Metallurgical / materials testing (laboratory)
 
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
-
-These match your strongest and most desired career direction.
+These match his strongest and most desired career direction.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_PRIMARY_JOB_TITLE_1]
-[YOUR_PRIMARY_JOB_TITLE_2]
-[YOUR_KEY_SKILL]
+Metallurgist
+Materials Engineer
+Materials Testing Engineer
+Laboratory Engineer metallurgy
+Failure Analysis Engineer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
+site:linkedin.com/jobs "Metallurgist" (Dubai OR "Abu Dhabi" OR Germany OR Netherlands OR Denmark OR Sweden)
+site:linkedin.com/jobs "Materials Engineer" "visa sponsorship"
+site:bayt.com "Metallurgist" UAE
+site:seek.com.au "Metallurgist" OR "Materials Engineer"
+"Materials Testing" "ISO/IEC 17025" Metallurgist job
 ```
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
+### Priority 2: Corrosion and welding qualification
 
-These match your domain expertise.
+These match his domain expertise.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_DOMAIN_KEYWORD_1]
-[YOUR_DOMAIN_KEYWORD_2]
+Materials and Corrosion Engineer
+Corrosion Engineer
+Welding Engineer
+Weld Qualification Engineer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:linkedin.com/jobs "Materials & Corrosion Engineer" (UAE OR Qatar OR Saudi)
+site:linkedin.com/jobs "Corrosion Engineer" offshore wind
+site:linkedin.com/jobs "Welding Engineer" "ASME IX" OR "ISO 15614"
+site:bayt.com "Corrosion Engineer" UAE
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+### Priority 3: QA/QC and process engineering (materials)
 
-Adjacent roles you could pivot into.
+Adjacent roles he could move into.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_ADJACENT_TITLE_1]
-[YOUR_ADJACENT_TITLE_2]
+QA/QC Engineer materials
+Quality Engineer metallurgy
+Foundry Engineer
+Process Engineer casting
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:linkedin.com/jobs "Quality Engineer" metallurgy (Germany OR Netherlands OR Denmark OR Sweden)
+site:linkedin.com/jobs "Foundry Engineer" OR "Casting Engineer"
+site:bayt.com "QA/QC Engineer" materials UAE
 ```
 
-### Priority 4: Broader Technical / Consulting
+### Priority 4: Laboratory leadership and digital lab roles
 
-Wider net for general technical roles.
+Wider net, slightly above or beside his current level.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_KEY_SKILL] developer
-technical consultant
+Laboratory Supervisor metallurgy
+Technical Manager laboratory ISO 17025
+Materials Scientist
 ```
 
 #### WebSearch-only (`site:` fallback)
 
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:linkedin.com/jobs "Laboratory Supervisor" metallurgical
+site:linkedin.com/jobs "Technical Manager" "ISO 17025" laboratory
+site:linkedin.com/jobs "Materials Scientist" metals
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+He is open to international relocation, so "commute distance" is replaced by market tiers. Always apply the Eligibility Gate (visa sponsorship) first.
+- Ideal: Germany, Netherlands, Denmark, Sweden (EU, sponsorship routes exist), and UAE (Dubai, Abu Dhabi, Sharjah) for a clear pay rise
+- Acceptable: United Kingdom (only with Skilled Worker sponsorship), Australia (only with sponsorship), Saudi Arabia, Qatar, Oman
+- Borderline: other EU countries with a non-English working language; Canada / New Zealand (often require local work rights)
+- Too far / skip: roles that require citizenship or security clearance, Switzerland (permit quotas), roles requiring German/Swedish/Danish/Dutch fluency
 
 ## Language Filter
 

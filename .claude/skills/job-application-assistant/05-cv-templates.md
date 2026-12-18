@@ -93,7 +93,7 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Avinash Xavy - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -103,16 +103,16 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{Avinash}{Xavy}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
+\address{Dubai, United Arab Emirates}{}{}
+\phone[mobile]{+971 58 896 3594}
+\email{avinashxavy888@gmail.com}
 % Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
 % One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
 % No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[YOUR_LINKEDIN_URL]}{\nolinkurl{[YOUR_LINKEDIN_URL]}}\\\href{[YOUR_GITHUB_URL]}{\nolinkurl{[YOUR_GITHUB_URL]}}\end{tabular}}
+\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{https://linkedin.com/in/avinashxavy}{\nolinkurl{linkedin.com/in/avinashxavy}}\end{tabular}}
 
 \begin{document}
 \makecvtitle
@@ -174,11 +174,14 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Metallurgist / Materials Testing (laboratory) roles:**
+> Metallurgist with nearly five years in metallurgical testing and foundry quality, currently at an ISO/IEC 17025-accredited laboratory in Dubai serving oil & gas, marine, EPC and offshore-wind clients. Hands-on in corrosion testing (ASTM G48, A262, G28), weld procedure qualification testing (ASME IX, EN ISO 15614-1, AWS D1.1, NORSOK M-601), metallography, mechanical testing and failure analysis. Built an LLM-based reporting workflow that cut certificate preparation time by about 90%.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Materials & Corrosion Engineer roles:**
+> Materials and corrosion specialist with nearly five years across testing and foundry quality, supporting ADNOC sour-gas and North Sea / Baltic offshore-wind projects. Qualifies materials to NACE MR0175 / ISO 15156, verifies chemistry and properties against mill certificates and class rules (ABS, DNV), and leads failure investigations to ASM Handbook Vol. 11, including under-deposit corrosion and fracture cases.
+
+**For Materials / Process Engineer (manufacturing, castings) roles:**
+> Materials engineer with foundry and laboratory experience: developed grey and Si-Mo ductile iron grades for glass-mould and high-temperature centrifugal castings, cut foundry rejection rate from 13.39% to 6.22% in three months with SPC-verified process controls, and now performs metallurgical testing and failure analysis in an ISO/IEC 17025 laboratory.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 

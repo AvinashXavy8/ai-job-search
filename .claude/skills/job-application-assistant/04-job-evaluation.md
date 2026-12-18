@@ -66,9 +66,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** corrosion testing (ASTM G48, A262, G28, A923; NACE MR0175 / ISO 15156), weld procedure qualification testing (ASME IX, EN ISO 15614-1, AWS D1.1, NORSOK M-601), mechanical testing (tensile, Charpy, bend, hardness), metallography, failure analysis, ISO/IEC 17025 laboratory work, materials verification against MTCs
+**Moderate match areas:** foundry metallurgy (ductile/grey cast iron, centrifugal casting), process quality (SPC, 8D, ISO 9001 audit), materials selection for sour service, Excel/Python/Power BI data and reporting automation, LLM-based lab automation
+**Weak match areas:** CWI/IWE/IWI, CSWIP, NDT certification (PCN/ASNT), AMPP/NACE certification, design-side material selection on FEED/EPC projects, site supervision, CALPHAD/Thermo-Calc, additive manufacturing, polymer extrusion, people management, German/Swedish/Danish/Dutch language
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -80,9 +80,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** metallurgical/corrosion/mechanical testing laboratories (ISO/IEC 17025), weld qualification testing, failure analysis, oil & gas / marine / offshore-wind materials testing, foundry quality and process engineering
+**Moderate:** materials & corrosion engineering (junior, design side), QA/QC engineering, welding engineering support, materials engineering in manufacturing (castings, aluminium, steel)
+**Entry-level:** senior/lead roles asking for 8+ years, R&D alloy-development roles needing an MSc/PhD, site/field inspection roles needing NDT or welding inspector certificates
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -99,7 +99,8 @@ Does the role and company culture match the behavioral profile?
 ### 4. Location & Logistics (Pass/Fail + Notes)
 - Within commute range: PASS
 - Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
+- Requires relocation: PASS if the employer offers visa sponsorship or the country needs none; he is open to international relocation
+- Requires local work rights / no sponsorship (outside UAE and India): FAIL, handled by the Eligibility Gate
 - Frequent international travel: FLAG (discuss with user)
 
 ### 5. Career Alignment & Motivation (0-100)
@@ -113,19 +114,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Move from UAE lab metallurgist to a Materials Engineer / Metallurgist / Materials & Corrosion Engineer role with clearly higher pay
+- Relocate internationally with employer sponsorship (Europe, UK, Australia, or a better-paid GCC role)
+- Grow from testing into engineering responsibility: material selection, failure analysis ownership, and digital/AI-enabled lab or quality work
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: failure analysis and root-cause work, developing new test methods, process improvement, building automation tools (Python/LLM), working on large energy and offshore projects
+- Tasks that drain: purely repetitive routine testing with no analysis, sales or business-development targets, roles far below his level (technician-only, driver, generic graduate schemes)
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: aiming for a clear pay increase; expectations given so far: AED 8,500/month all-inclusive (UAE, negotiable) and EUR 58,000 gross/year (Germany)
+- **Flexibility**: 30-day notice period; no driving licence
+- **Professional development**: certifications recruiters search for (AMPP/NACE, CSWIP 3.1, ISO/IEC 17025 internal auditor), engineering responsibility, possible MSc later
 
 ### 6. Salary Benchmark (Optional)
 

@@ -1,10 +1,9 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for Avinash Xavy
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+<!-- Populated by /setup on 2026-12-18 -->
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Avinash Xavy, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,87 +12,87 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
+<!-- Populated by /setup on 2026-12-18. Full detail is in .claude/skills/job-application-assistant/01-candidate-profile.md -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Avinash Xavy
+- **Location:** Dubai, United Arab Emirates (open to international relocation with visa sponsorship; no driving licence)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
-  <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
-  working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
-  undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
-  lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
-  04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+  | English | Professional working proficiency (fluent) |
+  | Malayalam | Native |
+  | Hindi | Professional working proficiency |
+  | Arabic | Basic |
+  <!-- No German, Swedish, Danish or Dutch: roles requiring them are excluded by the Language Gate. -->
+- **CV language:** English
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Employed, Metallurgist - Materials & Corrosion at EILAB (Dubai); notice period 30 days
+- **LinkedIn headline:** "Metallurgist | Materials & Corrosion Testing | ISO/IEC 17025 Laboratory"
 
 ### Work authorization
-<!-- One entry per country you apply in, always naming the country, entries separated by "; ".
-"Denmark: citizen, no sponsorship needed" skips the Eligibility Gate for postings in Denmark only.
-Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
-for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
-Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+- **Work authorization:** United Arab Emirates: resident on an employment visa, a new UAE employer must sponsor a new work permit (no outside sponsorship needed); India: citizen, no sponsorship needed; Germany: requires sponsorship (EU Blue Card or skilled-worker visa; degree rated Anabin H+, equivalent to a German Bachelor); United Kingdom: requires sponsorship (Skilled Worker visa); Netherlands: requires sponsorship; Denmark: requires sponsorship; Sweden: requires sponsorship; Australia: requires sponsorship; Saudi Arabia: requires employer work visa; Qatar: requires employer work visa; Oman: requires employer work visa
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **B.Tech in Metallurgical Engineering** (2017-2021) - APJ Abdul Kalam Technological University, Amal Jyothi College of Engineering, Kerala, India. CGPA 7.32/10.
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Metallurgist - Materials & Corrosion** (Nov 2024 - present) - **Emirates Industrial Laboratory (EILAB), Drydocks World** (Dubai, UAE)
+  - Corrosion testing (ASTM G48, A262, G28, A923), weld procedure qualification testing (ASME IX, EN ISO 15614-1, AWS D1.1, NORSOK M-601), Z-testing, materials verification vs MTCs and ABS/DNV rules
+  - Failure analysis to ASM Handbook Vol. 11 (under-deposit corrosion on hull plating, downhole tool fracture, FPSO pipe identification)
+  - Built an LLM-based ISO/IEC 17025 certificate reporting workflow: about 90% less report preparation time
+- **Technical Engineer - Metallurgist** (Jun 2023 - Oct 2024) - **Vijay Spheroidals Pvt. Ltd.** (Bengaluru, India)
+  - New grey and Si-Mo ductile iron grades for glass-mould and high-temperature centrifugal castings; IFEX 2024 paper
+- **Process Quality Engineer** (Apr 2022 - Jun 2023) - **Vijay Spheroidals Pvt. Ltd.** (Bengaluru, India)
+  - Rejection rate cut from 13.39% to 6.22% in three months, further 83% via RPM-control work instruction (SPC-verified)
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** corrosion testing, weld qualification testing, mechanical testing, metallography, failure analysis, ISO/IEC 17025
+- **Secondary:** foundry metallurgy (cast irons, centrifugal casting), process quality (SPC, 8D, ISO 9001 audit), NACE MR0175 / ISO 15156 material qualification
+- **Domain:** oil & gas, marine/shipbuilding, offshore wind, EPC material control (ADNOC MESC), foundry
+- **Software:** Excel (advanced), Python, Power BI, MATLAB, Claude / Claude Code
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- ISO/IEC 17025:2017 Internal Auditor - training in progress
+- ISO 9001:2015 internal process auditor (in-house role at Vijay Spheroidals)
+- Holds NO CWI/IWE/CSWIP/NDT/AMPP-NACE certificates: never claim them
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+- Xavy, A. (2024). Vertical Centrifugal Casting of Nodular Graphite Iron. Transactions of the Indian Institute of Foundrymen, IFEX 2024.
+- Xavy, A. et al. (2022). Study of Polyurethane for Flame Retardancy and Structural Stability. ICETMME. ISBN 978-93-5493-852-8.
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- Employee of the Year - EILAB (2024/25)
+- Drydocks World Appreciation Award
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+<!-- Inferred from work history; no formal assessment on file. -->
+- **Root-cause problem solver** - failure analysis, 8D, rejection-rate reduction
+- **Self-starting improver** - builds tools and new test methods without being asked
+- **Strengths:** standards discipline, analysis, automation, client technical support
+- **Growth areas:** people management, formal certifications
+- **Thrives in:** technical lab / quality / materials engineering teams on large industrial projects
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- Failure analysis and solving real material problems
+- Developing new methods and automating lab/quality work with Python and AI
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- Testing, inspection & certification labs: Element, Intertek, TÜV, SGS, Bureau Veritas, Applus+, TWI
+- Energy (oil & gas, offshore wind, cables): ADNOC, NKT, Ørsted, Equinor, NOV, Siemens Energy
+- Manufacturing / metals: castings, steel, aluminium, automotive and industrial suppliers
 
 ### Deal-breakers
-<!-- Hard constraints on job search. Language requirements are handled separately and
-automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- Roles that will not sponsor a work visa outside the UAE/India
+- Technician-level or clearly junior/graduate roles below his experience; non-technical roles (driver, pure sales)
+- Roles requiring defence/security clearance limited to citizens
+
+## Target role direction (for /scrape and /rank)
+- Primary: Metallurgist, Materials Engineer, Materials Testing / Laboratory Engineer
+- Secondary: Materials & Corrosion Engineer (junior/mid), Corrosion Engineer, Welding / Weld Qualification Engineer (lab side), Failure Analysis Engineer
+- Adjacent: QA/QC Engineer (materials), Foundry / Process Engineer (castings), Laboratory Supervisor / Technical Manager (ISO/IEC 17025)
+- Experience to target: 2-6 years required; flag 8+ years as a stretch
+- Target markets: UAE and GCC, Germany, Netherlands, Denmark, Sweden, UK, Australia, plus remote-sponsorship-friendly employers elsewhere
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)
